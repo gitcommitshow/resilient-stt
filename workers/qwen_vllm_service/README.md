@@ -3,6 +3,8 @@
 Optional local ASR via [vLLM Qwen3-ASR](https://docs.vllm.ai/projects/recipes/en/latest/Qwen/Qwen3-ASR.html).
 The orchestrator calls `POST /v1/audio/transcriptions` on whatever you start here.
 
+**Setup guide:** [docs/guides/vllm-qwen-asr.md](../../docs/guides/vllm-qwen-asr.md)
+
 ## Quick start (bootstrap script)
 
 From the repo root, with **Python 3.11+** and preferably [uv](https://docs.astral.sh/uv/) on PATH:
